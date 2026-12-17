@@ -1,0 +1,2 @@
+"dmenu_run -i -l 12 -p 'Run' -nb '#ffffed' -nf '#282a24' -sb '#53644e' -sf '#ffffed'"
+    Mod4 + d

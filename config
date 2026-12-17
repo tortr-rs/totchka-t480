@@ -1,0 +1,18 @@
+# Pale sage palette based on the second reference.
+outer_width = 2
+inner_width = 5
+outer_color = #eeeeda
+inner_color = #aeb8a7
+active_outer_color = #ffffed
+active_inner_color = #849581
+
+modifier = Mouse
+button1 = move
+button2 = none
+button3 = resize
+chord12 = terminal
+chord13 = lower
+chord23 = close
+
+terminal = st
+startup = xsetroot -solid '#8e9d85'
